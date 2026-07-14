@@ -1,0 +1,19 @@
+=================================================
+             ORDENACION QUICKSORT                 
+=================================================
+
+Arreglo original: 64 34 25 12 22 11 90 45 78 3 
+
+Proceso de particionamiento:
+
+Pivote colocado en indice 0 (valor 3) -> 3 34 25 12 22 11 90 45 78 64 
+Pivote colocado en indice 7 (valor 64) -> 3 34 25 12 22 11 45 64 78 90 
+Pivote colocado en indice 6 (valor 45) -> 3 34 25 12 22 11 45 64 78 90 
+Pivote colocado en indice 1 (valor 11) -> 3 11 25 12 22 34 45 64 78 90 
+Pivote colocado en indice 5 (valor 34) -> 3 11 25 12 22 34 45 64 78 90 
+Pivote colocado en indice 3 (valor 22) -> 3 11 12 22 25 34 45 64 78 90 
+Pivote colocado en indice 9 (valor 90) -> 3 11 12 22 25 34 45 64 78 90 
+
+=================================================
+Arreglo final ordenado: 3 11 12 22 25 34 45 64 78 90 
+=================================================

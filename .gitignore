@@ -1,0 +1,13 @@
+# Binarios compilados de C++
+practicas/**/bin/
+*.o
+*.out
+*.exe
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+*.swp
