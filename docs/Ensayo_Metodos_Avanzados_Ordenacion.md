@@ -1,10 +1,14 @@
 # Métodos Avanzados de Ordenación
 ### Shell Sort, Quicksort y Mergesort
 
-**Materia:** Estructura de Datos
+**Materia:** Estructura de Datos y Algoritmos
+**Carrera:** Ingeniería de Software
+**Universidad:** Universidad Domínico Americana (UNICDA)
 **Tema:** Ordenamiento y búsqueda (Capítulo 8)
 **Referencias del texto guía:** Tema 8.7 (p. 247, ejemplo 8.1, subtema 8.7.1) — Quicksort; Tema 8.8 (p. 250, ejemplo 8.3, subtema 8.8.1) — Mergesort
-**Nombre del estudiante:** _______________________
+**Nombre del estudiante:** Katia Nathaly Pujols Almanzar
+**Matrícula:** 2025-0089
+**Docente:** Edwin López
 **Fecha:** 14 de julio de 2026
 
 ---
